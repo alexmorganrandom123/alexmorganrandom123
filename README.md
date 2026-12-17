@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Ernesto Piñeiro 👋
 
-<!--
-**alexmorganrandom123/alexmorganrandom123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+· La Habana, Cuba 🇨🇺
 
-Here are some ideas to get you started:
+Construyo herramientas y contenido de **criptografía y ciberseguridad** en español, explicado para que cualquiera lo entienda.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Criptohebert
+Mi proyecto de divulgación: noticias verificadas, fundamentos de criptografía y retos semanales.
+- 📣 Canal de Telegram: [@criptohebert_oficial](https://t.me/criptohebert_oficial)
+- 📸 Instagram: [@hebert_pineiro](https://www.instagram.com/hebert_pineiro)
+
+## 🛠️ En qué trabajo
+- **Validador CRL** — firma de PDF sin conexión, con caché local de listas de revocación.
+- Laboratorios de seguridad en mis propios equipos y entornos controlados.
+
+## 💻 Tecnologías
+`Python` · `Criptografía aplicada` · `PKI / certificados` · `HTML` · `CSS` · `JavaScript` · `Linux`
+
+## 📫 Contacto
+Por el canal de Telegram de Criptohebert.
+
+> La seguridad no es un lujo: es un derecho de todos.
